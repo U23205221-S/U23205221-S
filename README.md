@@ -1,43 +1,68 @@
-# Renzo Sandoval Mio
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg" />
+    <img src="./assets/masthead-dark.svg" alt="Renzo Sandoval Mio - Frontend Developer & UX/UI Designer, Founding Member at Sync Astra" width="100%" />
+  </picture>
+</p>
 
-Frontend Developer & UX/UI Designer based in Chiclayo, Peru.
-Founding member at [Sync Astra](https://www.linkedin.com/company/sync-astra).
+<br />
 
-I design and build web and mobile interfaces around design systems, semantic Figma tokens, and applied UX ergonomics (Fitts, Hick, Miller, and Jakob) to keep complex workflows clear and fast. Outside frontend and product design, I write Linux/Wayland and CLI tools in Go.
+### `SYNOPSIS`
 
-## Open Source
+I work at the intersection of graphic design, applied UX laws (Fitts, Hick, Miller, Jakob), and frontend architecture. The goal is simple: remove mental friction from real software without stripping away visual character.
 
-| Project | Stack | What it does |
-| --- | --- | --- |
-| [NiriCast](https://github.com/U23205221-S/NiriCast) | Go, WebRTC, Wayland | Low-latency screen casting from Niri to Smart TV browsers with DMA-BUF H.264, TV-only audio, and an extended virtual monitor. |
-| [env-vault](https://github.com/U23205221-S/env-vault) | Go | Encrypted environment-file sharing across dev teams with no central server. |
+Day to day I run Niri on Linux/Wayland, build design systems in Figma, ship web and mobile interfaces with Astro, Next.js, React, and React Native, and write small zero-dependency tools in Go when I need something the desktop lacks.
 
-## Selected Product Work
+### `ENVIRONMENT`
 
-Full case studies and visual breakdowns live on [renzosandoval.tech](https://renzosandoval.tech).
-
-- **Prepárate+ UTP** (Top 5 National, Hackathon UTP+ 2026): Real-time AI interview simulator integrated with the UTP Student Portal over WebSockets, built with Next.js, TypeScript, and semantic Figma tokens.
-- **Di, la suit!** (Hackathon MPCH 2025): Municipal waste-management ecosystem combining a React operations dashboard for fleet and route tracking with a React Native citizen app and environmental chatbot.
-- **Q' Tal Lisura** (2026): Culinary e-commerce, table booking flow, and admin panel for order tracking, kitchen queues, inventory, and cash reconciliation.
-- **Te Encontré** (2026): Privacy-first platform for reporting missing vulnerable persons via QR or facial recognition without registration walls, anonymizing minors and guardians in the interface.
-
-## Stack
-
-| Area | Technologies |
+| Key | Setup |
 | --- | --- |
-| Frontend & Mobile | TypeScript, React, Next.js, Astro, Angular, React Native, Tailwind CSS |
-| Design & Motion | Figma (Design Systems, Variables, Tokens), UX Architecture, GSAP, Framer Motion, Three.js |
-| Systems & Backend | Go, Java, Spring Boot, Python, PostgreSQL, WebSockets, REST APIs, Linux / Wayland |
+| `WM` | Niri (Wayland) · Linux |
+| `FRONTEND` | TypeScript, Astro, Next.js, React, Angular, React Native |
+| `DESIGN` | Figma Tokens, Design Systems, Tailwind CSS, GSAP, Three.js |
+| `SYSTEMS` | Go, WebRTC, Java / Spring Boot, Python, PostgreSQL |
 
-## Background
+<br />
 
-- Systems & Computer Engineering at Universidad Tecnológica del Perú (UTP)
-- IBM SkillsBuild: Enterprise Design Thinking Practitioner
-- IBM SkillsBuild: Team Essentials for Designing AI Solutions
+### `SELECTED WORK`
 
-## Links
+<p align="center">
+  <a href="https://github.com/U23205221-S/NiriCast">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/lead-niricast-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/lead-niricast-light.svg" />
+      <img src="./assets/lead-niricast-dark.svg" alt="NiriCast - Low-latency Niri Wayland screen casting over WebRTC in Go" width="49%" />
+    </picture>
+  </a>
+  <a href="https://renzosandoval.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/lead-preparate-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/lead-preparate-light.svg" />
+      <img src="./assets/lead-preparate-dark.svg" alt="Prepárate+ UTP - Top 5 National Hackathon UTP+ 2026 AI interview simulator" width="49%" />
+    </picture>
+  </a>
+</p>
 
-- Portfolio: [renzosandoval.tech](https://renzosandoval.tech)
-- LinkedIn: [Renzo Sandoval Mio](https://www.linkedin.com/in/renzo-sandoval-mio-09b237393/)
-- Sync Astra: [linkedin.com/company/sync-astra](https://www.linkedin.com/company/sync-astra)
-- Email: [renzosa1906@gmail.com](mailto:renzosa1906@gmail.com)
+| Project | Summary | Stack | Year |
+| --- | --- | --- | ---: |
+| **[env-vault](https://github.com/U23205221-S/env-vault)** | Encrypted environment-file sharing across dev teams with no central server. | `Go · Public Repo` | `2026` |
+| **[Di, la suit!](https://renzosandoval.tech)** | Municipal waste-management ecosystem: React fleet dashboard and React Native citizen app (Hackathon MPCH). | `React · React Native` | `2025` |
+| **[Q' Tal Lisura](https://renzosandoval.tech)** | Culinary e-commerce, table booking flow, and live admin panel for orders, kitchen, and cash control. | `Next.js · TypeScript` | `2026` |
+| **[Te Encontré](https://renzosandoval.tech)** | Privacy-first QR and facial recognition alert flow anonymizing minors in emergency reports. | `React · Ethical UX` | `2026` |
+
+<br />
+
+### `SEE ALSO`
+
+<p>
+  <a href="https://renzosandoval.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cta-light.svg" />
+      <img src="./assets/cta-dark.svg" alt="Read full case studies at renzosandoval.tech" width="336" />
+    </picture>
+  </a>
+</p>
+
+[LinkedIn](https://www.linkedin.com/in/renzo-sandoval-mio-09b237393/) &nbsp;·&nbsp; [Sync Astra](https://www.linkedin.com/company/sync-astra) &nbsp;·&nbsp; [renzosa1906@gmail.com](mailto:renzosa1906@gmail.com)

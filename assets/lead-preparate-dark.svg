@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 176" width="416" height="176" role="img" aria-label="Prepárate+ UTP">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="415" height="175" rx="4" fill="#1B1E1E" stroke="#2C3136" />
+  <text x="22" y="30" fill="#E86A42" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.4">TOP 5 NATIONAL · HACKATHON UTP+</text>
+  <text x="394" y="30" text-anchor="end" fill="#848C8D" class="mono" font-size="10.5">2026</text>
+  <text x="22" y="62" fill="#F0F2F2" class="sans" font-size="20" font-weight="600" letter-spacing="-0.3">Prepárate+ UTP</text>
+  <text x="22" y="90" fill="#A4ABAB" class="sans" font-size="13">Real-time AI interview simulator coupled to the UTP</text>
+  <text x="22" y="109" fill="#A4ABAB" class="sans" font-size="13">Student Portal over WebSockets, designed with</text>
+  <text x="22" y="128" fill="#A4ABAB" class="sans" font-size="13">semantic Figma tokens and a calm conversational HUD.</text>
+  <line x1="22" y1="142" x2="394" y2="142" stroke="#23272B" stroke-width="1" />
+  <text x="22" y="160" fill="#848C8D" class="mono" font-size="11">Next.js · TypeScript · WebSockets · Figma Tokens</text>
+</svg>
