@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 30" width="848" height="30" role="img" aria-label="Trabajo seleccionado - Open Source y casos de estudio">
+  <defs><style>.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style></defs>
+  <text x="0" y="15" fill="#848C8D" class="mono" font-size="11" font-weight="600" letter-spacing="0.8">TRABAJO SELECCIONADO</text>
+  <text x="848" y="15" text-anchor="end" fill="#848C8D" class="mono" font-size="10.5" letter-spacing="0.6">OPEN SOURCE Y CASOS DE ESTUDIO</text>
+  <line x1="0" y1="28" x2="848" y2="28" stroke="#30363D" stroke-width="1" />
+</svg>

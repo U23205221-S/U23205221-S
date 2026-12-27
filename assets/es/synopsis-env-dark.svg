@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 206" width="848" height="206" role="img" aria-label="Sinopsis y entorno Linux/Wayland, Frontend, Diseño y Sistemas">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <text x="0" y="16" fill="#848C8D" class="mono" font-size="11" font-weight="600" letter-spacing="0.8">SINOPSIS</text>
+  <text x="0" y="46" fill="#F0F2F2" class="sans" font-size="14.5">Trabajo en el punto medio entre diseño gráfico, leyes</text>
+  <text x="0" y="69" fill="#F0F2F2" class="sans" font-size="14.5">aplicadas de UX (Fitts, Hick, Miller, Jakob) y arquitectura</text>
+  <text x="0" y="92" fill="#F0F2F2" class="sans" font-size="14.5">frontend. El objetivo es claro: quitar fricción mental del</text>
+  <text x="0" y="115" fill="#F0F2F2" class="sans" font-size="14.5">software real sin perder carácter visual.</text>
+  <text x="0" y="148" fill="#A4ABAB" class="sans" font-size="13.5">En mi día a día uso Niri sobre Linux/Wayland, armo sistemas de</text>
+  <text x="0" y="169" fill="#A4ABAB" class="sans" font-size="13.5">diseño en Figma, desarrollo interfaces con Astro, Next.js, React</text>
+  <text x="0" y="190" fill="#A4ABAB" class="sans" font-size="13.5">y React Native, y escribo herramientas ligeras en Go para Linux.</text>
+
+  <text x="498" y="16" fill="#848C8D" class="mono" font-size="11" font-weight="600" letter-spacing="0.8">ENTORNO</text>
+  <line x1="498" y1="30" x2="848" y2="30" stroke="#30363D" stroke-width="1" />
+
+  <text x="498" y="54" fill="#848C8D" class="mono" font-size="11">WM</text>
+  <text x="582" y="54" fill="#F0F2F2" class="sans" font-size="13">Niri (Wayland) · Linux</text>
+  <line x1="498" y1="68" x2="848" y2="68" stroke="#21262D" stroke-width="1" />
+
+  <text x="498" y="90" fill="#848C8D" class="mono" font-size="11">FRONTEND</text>
+  <text x="582" y="90" fill="#F0F2F2" class="sans" font-size="13">TypeScript, Astro, Next.js, React,</text>
+  <text x="582" y="108" fill="#F0F2F2" class="sans" font-size="13">Angular, React Native</text>
+  <line x1="498" y1="120" x2="848" y2="120" stroke="#21262D" stroke-width="1" />
+
+  <text x="498" y="142" fill="#848C8D" class="mono" font-size="11">DISEÑO</text>
+  <text x="582" y="142" fill="#F0F2F2" class="sans" font-size="13">Figma Tokens, Design Systems,</text>
+  <text x="582" y="160" fill="#F0F2F2" class="sans" font-size="13">Tailwind CSS, GSAP, Three.js</text>
+  <line x1="498" y1="172" x2="848" y2="172" stroke="#21262D" stroke-width="1" />
+
+  <text x="498" y="194" fill="#848C8D" class="mono" font-size="11">SISTEMAS</text>
+  <text x="582" y="194" fill="#F0F2F2" class="sans" font-size="13">Go, WebRTC, Spring Boot, Python, SQL</text>
+</svg>

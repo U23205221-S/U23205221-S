@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 44" width="848" height="44" role="img" aria-label="env-vault: Comparte archivos de entorno cifrados en equipo sin servidor central.">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <text x="2" y="27" fill="#F0F2F2" class="sans" font-size="13.5" font-weight="600">env-vault</text>
+  <text x="144" y="27" fill="#A4ABAB" class="sans" font-size="13">Comparte archivos de entorno cifrados en equipo sin servidor central.</text>
+  <text x="646" y="27" fill="#848C8D" class="mono" font-size="11.5">Go · Repo Público</text>
+  <text x="846" y="27" text-anchor="end" fill="#848C8D" class="mono" font-size="11.5">2026</text>
+  <line x1="0" y1="43.5" x2="848" y2="43.5" stroke="#21262D" stroke-width="1" />
+</svg>

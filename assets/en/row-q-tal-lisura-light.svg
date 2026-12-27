@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 848 44" width="848" height="44" role="img" aria-label="Q' Tal Lisura: Culinary e-commerce, table booking, and live kitchen and cash admin.">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <text x="2" y="27" fill="#141616" class="sans" font-size="13.5" font-weight="600">Q' Tal Lisura</text>
+  <text x="144" y="27" fill="#4A5050" class="sans" font-size="13">Culinary e-commerce, table booking, and live kitchen and cash admin.</text>
+  <text x="646" y="27" fill="#5C6364" class="mono" font-size="11.5">Next.js · TypeScript</text>
+  <text x="846" y="27" text-anchor="end" fill="#5C6364" class="mono" font-size="11.5">2026</text>
+  <line x1="0" y1="43.5" x2="848" y2="43.5" stroke="#E5E8EC" stroke-width="1" />
+</svg>
